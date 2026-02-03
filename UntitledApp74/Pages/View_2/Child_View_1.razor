@@ -1,0 +1,13 @@
+@layout View_2
+@page "/view-2/child-view-1"
+
+@inject NavigationManager NavigationManager
+
+<div class="row-layout child-view-1-container">
+    <IgbButton DisplayType="ButtonBaseType.Button" @onclick=@(() => NavigationManager.NavigateTo($"/view-3")) class="button" child_view_1-scope>
+        Child View 1
+    </IgbButton>
+</div>
+
+@code {
+}

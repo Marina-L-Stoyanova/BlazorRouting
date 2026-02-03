@@ -1,0 +1,19 @@
+@layout MainLayout
+@inherits LayoutComponentBase
+
+@inject NavigationManager NavigationManager
+
+<div class="row-layout view-2-container">
+    <IgbButton DisplayType="ButtonBaseType.Button" @onclick=@(() => NavigationManager.NavigateTo($"/view-2/child-view")) class="button" view_2-scope>
+        button 1
+    </IgbButton>
+    <IgbButton DisplayType="ButtonBaseType.Button" @onclick=@(() => NavigationManager.NavigateTo($"/view-2/child-view-1")) class="button" view_2-scope>
+        Button
+    </IgbButton>
+    <div class="view-container">
+        @Body
+    </div>
+</div>
+
+@code {
+}

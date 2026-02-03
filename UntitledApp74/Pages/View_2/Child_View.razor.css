@@ -1,0 +1,14 @@
+.row-layout {
+    display: flex;
+}
+.child-view-container {
+    justify-content: flex-start;
+    align-items: stretch;
+    align-content: flex-start;
+    height: 100%;
+}
+.button {
+    --ig-size: var(--ig-size-medium);
+    height: max-content;
+    flex-shrink: 0;
+}
